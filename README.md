@@ -7,6 +7,20 @@ This repository is a PyTorch implementation of the paper [Controllable Dynamic M
 ### Dependencies
 Create a conda environment with `environment.yml`.
 
+### Training
+- Train supernet 
+```
+python train_supernet.py --out-dir <supernet save path>
+```
+- Train edge hypernet
+```
+python train_hypernet_edge.py --supernet-path <supernet checkpoint> --out-dir <edge hypernet save path>
+```
+- Train weight hypernet
+```
+python train_hypernet_weight.py --supernet-path <supernet checkpoint from prev. step> --hypernet-edge-path <edge hypernet checkpoint> --out-dir <weight hypernet save path>
+```
+
 ### Citation
 If you use this code in your research please consider citing
 ```
