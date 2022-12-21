@@ -1,8 +1,8 @@
-# DECISION
-Unsupervised Multi-source Domain Adaptation Without Access to Source Data (CVPR '21 Oral)
+# DYMU
+Controllable Dynamic Multi-task Architectures
 
 ### Overview
-This repository is a PyTorch implementation of the paper [Unsupervised Multi-source Domain Adaptation Without Access to Source Data](https://arxiv.org/pdf/2104.01845.pdf) published at [CVPR 2021](http://cvpr2021.thecvf.com/). This code is based on the [SHOT](https://github.com/tim-learn/SHOT) repository.
+This repository is a PyTorch implementation of the paper [Controllable Dynamic Multi-task Architectures](https://arxiv.org/abs/2203.14949) published at [CVPR 2022](http://cvpr2022.thecvf.com/). 
 
 ### Dependencies
 Create a conda environment with `environment.yml`.
